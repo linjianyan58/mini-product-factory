@@ -1,0 +1,1180 @@
+{
+  "schemaVersion": 1,
+  "id": "archive-example",
+  "type": "quiz",
+  "updatedAt": "2026-11-19T00:00:00.000Z",
+  "status": "draft",
+  "reportLabels": {
+    "era": "时代背景",
+    "identity": "前世身份",
+    "occupation": "职业",
+    "traits": "性格特征",
+    "story": "专属故事",
+    "wish": "未完成的心愿",
+    "mapping": "今生性格映射"
+  },
+  "info": {
+    "name": "前世档案馆",
+    "subtitle": "循着今生的线索，翻开一卷旧时光。",
+    "description": "在十二段情景里作出选择，翻阅属于你的虚构前世档案。档案将记录你曾身处的时代、身份与职业，还有一段未被写完的故事。",
+    "cover": "@moon-gate",
+    "opening": "档案馆只在黄昏开门。有人把一封没有署名的信留在柜台上，也有人等了很久，才回来认领自己的故事。",
+    "instructions": "每题选一个最贴近直觉的答案。可以返回修改，提交后会按五个维度比对八种人物画像。",
+    "duration": "约 3 分钟",
+    "resultNote": "读完你的故事后，可以把档案保存为一张分享图。",
+    "disclaimer": "这是虚构的娱乐测试。匹配指数仅表示答案与预设人物画像的接近程度。",
+    "brand": "前世档案馆"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "title": "渡口只剩最后一班船",
+      "description": "暮色将合，船夫问你去往何处。",
+      "image": "",
+      "options": [
+        {
+          "id": "o1",
+          "text": "请他带我去地图最边缘的那个渡口",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 5,
+            "empathy": 1.5,
+            "action": 4,
+            "independence": 4.5,
+            "reason": 3
+          }
+        },
+        {
+          "id": "o2",
+          "text": "把座位留给抱着孩子的旅人",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1,
+            "empathy": 5,
+            "action": 3,
+            "independence": 2,
+            "reason": 4
+          }
+        },
+        {
+          "id": "o3",
+          "text": "问清水位和航线，再选最稳妥的方向",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 3,
+            "empathy": 1,
+            "action": 2.5,
+            "independence": 3.5,
+            "reason": 5
+          }
+        },
+        {
+          "id": "o4",
+          "text": "留在岸边，把此刻的雾和灯写下来",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 2.5,
+            "empathy": 2.5,
+            "action": 1,
+            "independence": 4.5,
+            "reason": 3.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "title": "旧匣里有一封无人认领的信",
+      "description": "封口没有名字，只压着一片干叶。",
+      "image": "",
+      "options": [
+        {
+          "id": "o1",
+          "text": "从叶片和印泥寻找写信的线索",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 3,
+            "empathy": 1,
+            "action": 2.5,
+            "independence": 3.5,
+            "reason": 5
+          }
+        },
+        {
+          "id": "o2",
+          "text": "循着送信人的路线去下一个镇子",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 4,
+            "empathy": 3.5,
+            "action": 4.5,
+            "independence": 4,
+            "reason": 2.5
+          }
+        },
+        {
+          "id": "o3",
+          "text": "替失主保管，并在原处留下字条",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 4,
+            "action": 5,
+            "independence": 2,
+            "reason": 3
+          }
+        },
+        {
+          "id": "o4",
+          "text": "把旧信纸修好，连同匣子一起交还",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 1.5,
+            "action": 3.5,
+            "independence": 3.5,
+            "reason": 4.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "title": "街巷突然漆黑一片",
+      "description": "城门前的灯一盏接一盏熄灭。",
+      "image": "",
+      "options": [
+        {
+          "id": "o1",
+          "text": "先带老人与孩子到宽敞的地方",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 4,
+            "action": 5,
+            "independence": 2,
+            "reason": 3
+          }
+        },
+        {
+          "id": "o2",
+          "text": "观察熄灯的次序，找出问题来自哪里",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 3,
+            "empathy": 1,
+            "action": 2.5,
+            "independence": 3.5,
+            "reason": 5
+          }
+        },
+        {
+          "id": "o3",
+          "text": "试着从更高处看清整座城的变化",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 5,
+            "empathy": 1.5,
+            "action": 4,
+            "independence": 4.5,
+            "reason": 3
+          }
+        },
+        {
+          "id": "o4",
+          "text": "用曲声让惊慌的人听见彼此还在",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 2.5,
+            "empathy": 4,
+            "action": 1,
+            "independence": 2.5,
+            "reason": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "title": "一位老人要送你一件旧物",
+      "description": "他把摊上的四样物件向你推近。",
+      "image": "",
+      "options": [
+        {
+          "id": "o1",
+          "text": "刻有尺度的铜尺",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 1.5,
+            "action": 3.5,
+            "independence": 3.5,
+            "reason": 4.5
+          }
+        },
+        {
+          "id": "o2",
+          "text": "记着旧病症的手抄册",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1,
+            "empathy": 5,
+            "action": 3,
+            "independence": 2,
+            "reason": 4
+          }
+        },
+        {
+          "id": "o3",
+          "text": "折痕里夹着一枚叶片的地图",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 5,
+            "empathy": 1.5,
+            "action": 4,
+            "independence": 4.5,
+            "reason": 3
+          }
+        },
+        {
+          "id": "o4",
+          "text": "琴弦已经换过两次的旧琴",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 2.5,
+            "empathy": 4,
+            "action": 1,
+            "independence": 2.5,
+            "reason": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "title": "同伴在山路上受伤",
+      "description": "最近的村落还要走两个时辰。",
+      "image": "",
+      "options": [
+        {
+          "id": "o1",
+          "text": "检查伤处，并在安全地方陪着同伴",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1,
+            "empathy": 5,
+            "action": 3,
+            "independence": 2,
+            "reason": 4
+          }
+        },
+        {
+          "id": "o2",
+          "text": "背起同伴，赶往前面亮灯的人家",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 4,
+            "action": 5,
+            "independence": 2,
+            "reason": 3
+          }
+        },
+        {
+          "id": "o3",
+          "text": "留下标记，沿近路去找救援",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 4,
+            "empathy": 3.5,
+            "action": 4.5,
+            "independence": 4,
+            "reason": 2.5
+          }
+        },
+        {
+          "id": "o4",
+          "text": "拆几片竹板，临时做一副夹板",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 1.5,
+            "action": 3.5,
+            "independence": 3.5,
+            "reason": 4.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "title": "你能换来一整天的清闲",
+      "description": "没人知道这一天你打算如何度过。",
+      "image": "",
+      "options": [
+        {
+          "id": "o1",
+          "text": "关窗读完那本搁了很久的书",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 2.5,
+            "empathy": 2.5,
+            "action": 1,
+            "independence": 4.5,
+            "reason": 3.5
+          }
+        },
+        {
+          "id": "o2",
+          "text": "到茶摊听陌生人说各自的故乡",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 2.5,
+            "empathy": 4,
+            "action": 1,
+            "independence": 2.5,
+            "reason": 1
+          }
+        },
+        {
+          "id": "o3",
+          "text": "反复试验一个始终解不开的机关",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 3,
+            "empathy": 1,
+            "action": 2.5,
+            "independence": 3.5,
+            "reason": 5
+          }
+        },
+        {
+          "id": "o4",
+          "text": "去港口搭一班从未坐过的船",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 5,
+            "empathy": 1.5,
+            "action": 4,
+            "independence": 4.5,
+            "reason": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "title": "有人借走了你最珍惜的东西",
+      "description": "约定归还的时间已经过去三天。",
+      "image": "",
+      "options": [
+        {
+          "id": "o1",
+          "text": "亲自去问清楚，路上也听听对方的难处",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 4,
+            "empathy": 3.5,
+            "action": 4.5,
+            "independence": 4,
+            "reason": 2.5
+          }
+        },
+        {
+          "id": "o2",
+          "text": "先弄明白对方为什么需要它",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1,
+            "empathy": 5,
+            "action": 3,
+            "independence": 2,
+            "reason": 4
+          }
+        },
+        {
+          "id": "o3",
+          "text": "看看有没有别的办法做出同样的东西",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 1.5,
+            "action": 3.5,
+            "independence": 3.5,
+            "reason": 4.5
+          }
+        },
+        {
+          "id": "o4",
+          "text": "给它写一段曲子，再决定要不要追回",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 2.5,
+            "empathy": 4,
+            "action": 1,
+            "independence": 2.5,
+            "reason": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "title": "暴雨中的客栈有一间空房",
+      "description": "门外还有几位没地方落脚的人。",
+      "image": "",
+      "options": [
+        {
+          "id": "o1",
+          "text": "让大家先挤进来，再去找干柴和热水",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 4,
+            "action": 5,
+            "independence": 2,
+            "reason": 3
+          }
+        },
+        {
+          "id": "o2",
+          "text": "向掌柜借出空厅，安排轮流休息",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 3,
+            "empathy": 1,
+            "action": 2.5,
+            "independence": 3.5,
+            "reason": 5
+          }
+        },
+        {
+          "id": "o3",
+          "text": "把房间让给发热的人，自己守着火",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1,
+            "empathy": 5,
+            "action": 3,
+            "independence": 2,
+            "reason": 4
+          }
+        },
+        {
+          "id": "o4",
+          "text": "去敲附近几户的门，一起想法子",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 4,
+            "empathy": 3.5,
+            "action": 4.5,
+            "independence": 4,
+            "reason": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "title": "城主请你留下一样作品",
+      "description": "它会被放进一百年后才能打开的箱子。",
+      "image": "",
+      "options": [
+        {
+          "id": "o1",
+          "text": "一封写给未来陌生人的信",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 2.5,
+            "empathy": 2.5,
+            "action": 1,
+            "independence": 4.5,
+            "reason": 3.5
+          }
+        },
+        {
+          "id": "o2",
+          "text": "一份记录水渠和粮仓的图",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 3,
+            "empathy": 1,
+            "action": 2.5,
+            "independence": 3.5,
+            "reason": 5
+          }
+        },
+        {
+          "id": "o3",
+          "text": "一件用旧料造好、还能继续使用的器物",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 1.5,
+            "action": 3.5,
+            "independence": 3.5,
+            "reason": 4.5
+          }
+        },
+        {
+          "id": "o4",
+          "text": "一段只用简谱就能复奏的曲子",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 2.5,
+            "empathy": 4,
+            "action": 1,
+            "independence": 2.5,
+            "reason": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "title": "你在入夜后抵达陌生城镇",
+      "description": "刚下过雨，街道光亮如镜。",
+      "image": "",
+      "options": [
+        {
+          "id": "o1",
+          "text": "哪里有灯亮着，就去哪里打听故事",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 4,
+            "empathy": 3.5,
+            "action": 4.5,
+            "independence": 4,
+            "reason": 2.5
+          }
+        },
+        {
+          "id": "o2",
+          "text": "先沿城墙走一圈，画下门和岔路",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 5,
+            "empathy": 1.5,
+            "action": 4,
+            "independence": 4.5,
+            "reason": 3
+          }
+        },
+        {
+          "id": "o3",
+          "text": "帮正在收摊的人搭一把手",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 4,
+            "action": 5,
+            "independence": 2,
+            "reason": 3
+          }
+        },
+        {
+          "id": "o4",
+          "text": "坐在屋檐下，听水从瓦上落下来",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 2.5,
+            "empathy": 2.5,
+            "action": 1,
+            "independence": 4.5,
+            "reason": 3.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "title": "摊主许你选一种本事",
+      "description": "他说真正学会它要花十年。",
+      "image": "",
+      "options": [
+        {
+          "id": "o1",
+          "text": "在一群人慌乱时，把大家安稳带回家",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 4,
+            "action": 5,
+            "independence": 2,
+            "reason": 3
+          }
+        },
+        {
+          "id": "o2",
+          "text": "读懂一份旧图，从中找出少画的东西",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 3,
+            "empathy": 1,
+            "action": 2.5,
+            "independence": 3.5,
+            "reason": 5
+          }
+        },
+        {
+          "id": "o3",
+          "text": "让裂开的木与瓷重新接得牢固",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 1.5,
+            "action": 3.5,
+            "independence": 3.5,
+            "reason": 4.5
+          }
+        },
+        {
+          "id": "o4",
+          "text": "仅凭气味与触感辨明药材",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1,
+            "empathy": 5,
+            "action": 3,
+            "independence": 2,
+            "reason": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "title": "天快亮时，你准备离开",
+      "description": "你只有一点时间给这里做个告别。",
+      "image": "",
+      "options": [
+        {
+          "id": "o1",
+          "text": "踏上下一段路，在沿途寄回一封信",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 5,
+            "empathy": 1.5,
+            "action": 4,
+            "independence": 4.5,
+            "reason": 3
+          }
+        },
+        {
+          "id": "o2",
+          "text": "把未说出口的话夹进房里的书页",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 2.5,
+            "empathy": 2.5,
+            "action": 1,
+            "independence": 4.5,
+            "reason": 3.5
+          }
+        },
+        {
+          "id": "o3",
+          "text": "把火照料好，让晚归的人看得见门",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 1.5,
+            "empathy": 4,
+            "action": 5,
+            "independence": 2,
+            "reason": 3
+          }
+        },
+        {
+          "id": "o4",
+          "text": "记住屋檐滴水的节拍，在新地方弹给人听",
+          "description": "",
+          "image": "",
+          "scores": {
+            "explore": 2.5,
+            "empathy": 4,
+            "action": 1,
+            "independence": 2.5,
+            "reason": 1
+          }
+        }
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "explore",
+      "name": "探索欲",
+      "description": "面对未知时主动寻找新信息的倾向。"
+    },
+    {
+      "id": "empathy",
+      "name": "共情力",
+      "description": "对他人感受和处境的敏感程度。"
+    },
+    {
+      "id": "action",
+      "name": "行动力",
+      "description": "在不确定中采取实际行动的倾向。"
+    },
+    {
+      "id": "independence",
+      "name": "独立性",
+      "description": "按自己的节奏判断和行动的倾向。"
+    },
+    {
+      "id": "reason",
+      "name": "理性程度",
+      "description": "通过观察、比较和证据形成判断的倾向。"
+    }
+  ],
+  "results": [
+    {
+      "id": "r1",
+      "name": "隐世文人",
+      "subtitle": "把寻常日子抄进书里的人",
+      "era": "南宋 · 临安城外",
+      "identity": "竹坡书坊的誊书人",
+      "occupation": "抄书与修订地方志",
+      "traits": "沉静、敏锐、善于独处",
+      "story": "那年山洪带走了石桥，官册上只写「桥毁」。你跑去问每户人家，才知道桥边卖过春茶，有人在那儿成亲，还有人每天借桥上的风晒药。重修地方志时，你多添了几页，把桥的名字和这些琐事一起留下。",
+      "wish": "替没有姓名的船工留下一篇传记",
+      "mapping": "你常把细节记得很久，也愿意给慢一点的判断留出位置。",
+      "keywords": [
+        "静观",
+        "笔墨",
+        "留白"
+      ],
+      "image": "@moon-gate",
+      "profile": {
+        "explore": 45,
+        "empathy": 48,
+        "action": 18,
+        "independence": 88,
+        "reason": 69
+      },
+      "weights": {
+        "explore": 1,
+        "empathy": 1,
+        "action": 0.8,
+        "independence": 1.6,
+        "reason": 1.1
+      }
+    },
+    {
+      "id": "r2",
+      "name": "江湖行者",
+      "subtitle": "把一诺千金背在行囊里",
+      "era": "明代 · 川陕古道",
+      "identity": "跨州行旅的信使",
+      "occupation": "护送旅人和书信",
+      "traits": "机变、爽快、有担当",
+      "story": "你原定在冬至前送完三封信，却在山口碰上大雪。一位姑娘请你捎回她平安抵达的消息。你把原先那封报险的信换下来，绕道河谷才进了镇。她家院子里已挂了一夜的灯。你走时，他们塞来热饼，你留了一半给下一程的马夫。",
+      "wish": "沿着河谷把一张被雨淋坏的地图画完",
+      "mapping": "你喜欢亲自看一眼，也常把一句答应记得比自己的行程更牢。",
+      "keywords": [
+        "远行",
+        "守诺",
+        "应变"
+      ],
+      "image": "@moon-gate",
+      "profile": {
+        "explore": 83,
+        "empathy": 68,
+        "action": 85,
+        "independence": 80,
+        "reason": 47
+      },
+      "weights": {
+        "explore": 1.3,
+        "empathy": 1,
+        "action": 1.3,
+        "independence": 1,
+        "reason": 0.8
+      }
+    },
+    {
+      "id": "r3",
+      "name": "守护者",
+      "subtitle": "城门最后一盏灯的看守人",
+      "era": "北宋 · 河东边城",
+      "identity": "夜巡队的一名领队",
+      "occupation": "巡守城门与渡口",
+      "traits": "果断、忠实、愿意带头",
+      "story": "那年河冰开得早，摆渡人误将浮冰当成了岸。你让人在城墙系起绳结，一处一处沿坡点灯，再带人下到渡口等船。等到末班小舟靠岸，才发现上面只是两个去外村做工的人。天亮之前，你把他们湿透的鞋放在城门的火旁烘干。",
+      "wish": "放下守门的哨牌，回家过一次完整的年",
+      "mapping": "你很容易察觉谁被遗漏，也常在场面混乱时先做一件能让人安心的事。",
+      "keywords": [
+        "担当",
+        "坚定",
+        "守望"
+      ],
+      "image": "@moon-gate",
+      "profile": {
+        "explore": 26,
+        "empathy": 80,
+        "action": 95,
+        "independence": 35,
+        "reason": 58
+      },
+      "weights": {
+        "explore": 0.8,
+        "empathy": 1.5,
+        "action": 1.4,
+        "independence": 1,
+        "reason": 1
+      }
+    },
+    {
+      "id": "r4",
+      "name": "匠心大师",
+      "subtitle": "总能让旧器物重新工作",
+      "era": "明代 · 苏州阊门",
+      "identity": "坊巷里的修器师傅",
+      "occupation": "木作与机关修复",
+      "traits": "耐心、务实、专注",
+      "story": "织坊的水车坏在开工前一夜，换件得等半月。你问学徒借来一把旧伞，用伞骨做了新的拨杆，又给轴添进一块能拿出来替换的楔子。几个月后，掌柜把买来的铜轮搁在墙角，说还是先让这把伞转下去。",
+      "wish": "把修过的器物和用过的尺寸写成一本小册",
+      "mapping": "你享受把一件复杂的事拆到手边能动的大小。",
+      "keywords": [
+        "手艺",
+        "耐心",
+        "修复"
+      ],
+      "image": "@moon-gate",
+      "profile": {
+        "explore": 32,
+        "empathy": 30,
+        "action": 72,
+        "independence": 69,
+        "reason": 90
+      },
+      "weights": {
+        "explore": 0.9,
+        "empathy": 1,
+        "action": 1.2,
+        "independence": 1,
+        "reason": 1.4
+      }
+    },
+    {
+      "id": "r5",
+      "name": "谋略之士",
+      "subtitle": "从无声处读出局势",
+      "era": "战国 · 渭水城邑",
+      "identity": "水利署的记事吏",
+      "occupation": "丈量田地与调度渠闸",
+      "traits": "审慎、清醒、看重证据",
+      "story": "两村为了开闸先后吵了一季。你在田边等了三次涨水，发现议事所用的渠图漏画了一个回弯。改用新的水位标记后，两村第一次在同一天灌完田。后来他们把路边多出的石尺交给你，上面多刻了两道你从未提过的刻痕。",
+      "wish": "去看看当年这条渠汇入的大河",
+      "mapping": "你习惯先观察局面，再选一个环节做小试验。",
+      "keywords": [
+        "观察",
+        "判断",
+        "布局"
+      ],
+      "image": "@moon-gate",
+      "profile": {
+        "explore": 61,
+        "empathy": 21,
+        "action": 53,
+        "independence": 68,
+        "reason": 98
+      },
+      "weights": {
+        "explore": 1,
+        "empathy": 1,
+        "action": 0.8,
+        "independence": 1,
+        "reason": 1.6
+      }
+    },
+    {
+      "id": "r6",
+      "name": "仁心医者",
+      "subtitle": "在天亮以前把药煎好",
+      "era": "清代 · 江南水乡",
+      "identity": "沿河坐诊的乡医",
+      "occupation": "采药与走访病家",
+      "traits": "细致、克制、善于倾听",
+      "story": "药铺闭门后，门缝仍递进一张纸，说村尾有个孩子几夜没睡。你借灯登舟，摸黑走到那家，才知道屋里的所有人都在轮流照看孩子。以后每次走访，你都会顺手问问守夜人吃过没有。纸上的脉象与药方旁，你也开始记下究竟是谁照管一家的灯。",
+      "wish": "在渡口设一间雨夜有人值守的小药棚",
+      "mapping": "你会看见那些容易被当作理所当然的付出，也愿意耐心陪人把事做完。",
+      "keywords": [
+        "慈心",
+        "倾听",
+        "照顾"
+      ],
+      "image": "@moon-gate",
+      "profile": {
+        "explore": 22,
+        "empathy": 98,
+        "action": 59,
+        "independence": 42,
+        "reason": 76
+      },
+      "weights": {
+        "explore": 0.8,
+        "empathy": 1.6,
+        "action": 1,
+        "independence": 1,
+        "reason": 1.2
+      }
+    },
+    {
+      "id": "r7",
+      "name": "风雅乐师",
+      "subtitle": "为相逢与告别记下旋律",
+      "era": "唐代 · 扬州",
+      "identity": "沿运河演奏的乐人",
+      "occupation": "演奏、谱曲与传艺",
+      "traits": "细腻、随和、感知敏锐",
+      "story": "你原为一条货船写迎客曲，练到最后只留下了三记短音。那节拍来自半夜替你划船的大娘，她用桨尾敲船帮招呼岸上的家人。多年之后，一位陌生人在别处合上了下一句，你才知道这三声早就顺着运河传过了几座城。",
+      "wish": "再去大娘靠岸的地方，给她听完整支曲子",
+      "mapping": "你常记得气氛与声音，擅长用轻巧的方式表达那些难以说出口的东西。",
+      "keywords": [
+        "旋律",
+        "感受",
+        "相遇"
+      ],
+      "image": "@moon-gate",
+      "profile": {
+        "explore": 50,
+        "empathy": 80,
+        "action": 24,
+        "independence": 48,
+        "reason": 23
+      },
+      "weights": {
+        "explore": 1,
+        "empathy": 1.3,
+        "action": 1,
+        "independence": 1,
+        "reason": 1
+      }
+    },
+    {
+      "id": "r8",
+      "name": "探索者",
+      "subtitle": "在地图的空白处醒来",
+      "era": "明代 · 东南沿海",
+      "identity": "随船绘制岸线的学徒",
+      "occupation": "记录航线与风候",
+      "traits": "好奇、独立、能适应变化",
+      "story": "第一次出海，你们预定看见青崖后转向，却只等到一整夜雾。你记下海鸟回巢的方向，请退班的舵手讲四次潮声的区别，再把船绕到两人都没走过的水面。第二天回港，摊开图时你先画下一段海岸，最后才在旁边留出一片空地。",
+      "wish": "为尚未走过的海湾留下一整页空白",
+      "mapping": "未知会激起你的兴趣。你常常边做边校准，并乐意给新发现留下位置。",
+      "keywords": [
+        "好奇",
+        "方向",
+        "开拓"
+      ],
+      "image": "@moon-gate",
+      "profile": {
+        "explore": 100,
+        "empathy": 30,
+        "action": 76,
+        "independence": 92,
+        "reason": 64
+      },
+      "weights": {
+        "explore": 1.6,
+        "empathy": 0.8,
+        "action": 1,
+        "independence": 1.2,
+        "reason": 1
+      }
+    }
+  ],
+  "theme": {
+    "id": "archive",
+    "name": "东方复古神秘风",
+    "primary": "#a8442e",
+    "secondary": "#e6b987",
+    "background": "#211917",
+    "textColor": "#f3e3ca",
+    "surface": "#2f231f",
+    "buttonText": "#fff0dc",
+    "border": "#745340",
+    "radius": 6,
+    "fontSize": 15,
+    "font": "serif",
+    "card": "border",
+    "button": "solid",
+    "resultCard": "frame",
+    "backgroundImage": "",
+    "coverLayout": "framed"
+  },
+  "storyComposer": {
+    "enabled": true,
+    "title": "前世记忆碎片拼接",
+    "fragments": [
+      {
+        "id": "frag-open-explore",
+        "slot": "opening",
+        "title": "起笔 · 未绘之岸",
+        "text": "你的档案第一页粘着半枚盐渍地图，墨迹在折痕里晕开。旁人只在城郭内记年，你却从每一次离岸与越岭算起。",
+        "dimensionId": "explore",
+        "minScore": 65,
+        "priority": 30
+      },
+      {
+        "id": "frag-open-empathy",
+        "slot": "opening",
+        "title": "起笔 · 檐下留灯",
+        "text": "卷首没有显赫名讳，只记着几处雨夜里被你点亮的灯盏。那些与你擦肩的陌生人，都在后来替你记住了这一页。",
+        "dimensionId": "empathy",
+        "minScore": 65,
+        "priority": 25
+      },
+      {
+        "id": "frag-open-reason",
+        "slot": "opening",
+        "title": "起笔 · 水位刻痕",
+        "text": "档案夹层里留着一枚细刻分寸的旧尺。凡人容易在喧闹里失准，你偏习惯先看清潮位与秩序，再落下第一笔。",
+        "dimensionId": "reason",
+        "minScore": 65,
+        "priority": 20
+      },
+      {
+        "id": "frag-open-default",
+        "slot": "opening",
+        "title": "起笔 · 黄昏渡口",
+        "text": "档案从暮色将合的渡口开始。雾气遮住了大半程旧路，唯有你随手写下的几行批注，仍清晰可辨。",
+        "priority": 5
+      },
+      {
+        "id": "frag-turn-action",
+        "slot": "turning",
+        "title": "转折 · 孤身赴约",
+        "text": "变故来得比传信更快。众人还在议论风向时，你已经收起行囊先一步跨出门槛，把迟疑留在了身后。",
+        "dimensionId": "action",
+        "minScore": 62,
+        "priority": 30
+      },
+      {
+        "id": "frag-turn-indep",
+        "slot": "turning",
+        "title": "转折 · 独步逆流",
+        "text": "当所有人都沿着官道折返，你偏偏转身走向寂静的小巷。那次无人作陪的绕路，改写了你后来十年的轨迹。",
+        "dimensionId": "independence",
+        "minScore": 62,
+        "priority": 25
+      },
+      {
+        "id": "frag-turn-default",
+        "slot": "turning",
+        "title": "转折 · 暗巷熄灯",
+        "text": "那一夜城门灯火接连熄灭。你在微弱的余光里停了片刻，听清了自己的呼吸，也由此作出了真正属于自己的选择。",
+        "priority": 5
+      },
+      {
+        "id": "frag-detail-q4-ruler",
+        "slot": "detail",
+        "title": "旧物 · 铜尺微光",
+        "text": "老人赠你的那柄铜尺一直留在袖中。每当局面纷乱，指尖触到刻度的那一刻，你总能找回最初的定力。",
+        "questionId": "q4",
+        "optionId": "o1",
+        "priority": 40
+      },
+      {
+        "id": "frag-detail-q4-book",
+        "slot": "detail",
+        "title": "旧物 · 手抄医册",
+        "text": "你收下的那本手抄旧册被翻得毛边卷起，空白处又添进了许多新名字——那是你一路照拂过的人留下的记号。",
+        "questionId": "q4",
+        "optionId": "o2",
+        "priority": 40
+      },
+      {
+        "id": "frag-detail-q4-map",
+        "slot": "detail",
+        "title": "旧物 · 夹叶古图",
+        "text": "地图折痕里的那片干叶始终没有碎裂。它提醒你，真正值得抵达的地方，往往藏在尚未标出名字的空白处。",
+        "questionId": "q4",
+        "optionId": "o3",
+        "priority": 40
+      },
+      {
+        "id": "frag-detail-q4-qin",
+        "slot": "detail",
+        "title": "旧物 · 换弦旧琴",
+        "text": "那张换过两次弦的旧琴陪你走过许多夜路。言语到不了的地方，几声轻缓的余韵替你留住了重逢的暗号。",
+        "questionId": "q4",
+        "optionId": "o4",
+        "priority": 40
+      },
+      {
+        "id": "frag-end-empathy",
+        "slot": "ending",
+        "title": "收束 · 借灯而行",
+        "text": "档案末页写着：你曾把温暖留给素昧平生的人，因此今生每逢风雨，也总有一盏意料之外的灯替你照亮台阶。",
+        "dimensionId": "empathy",
+        "minScore": 60,
+        "priority": 25
+      },
+      {
+        "id": "frag-end-explore",
+        "slot": "ending",
+        "title": "收束 · 留白待续",
+        "text": "卷尾特意空出了整整半页宣纸。前世未走完的渡口与海湾，正等待你在今生用新的脚步继续填满。",
+        "dimensionId": "explore",
+        "minScore": 60,
+        "priority": 20
+      },
+      {
+        "id": "frag-end-default",
+        "slot": "ending",
+        "title": "收束 · 印泥未干",
+        "text": "合上卷宗时，页脚的朱砂印仿佛仍带着余温。那些跨越时光的习性与偏爱，其实一直在替你续写未完的篇章。",
+        "priority": 5
+      }
+    ]
+  }
+}

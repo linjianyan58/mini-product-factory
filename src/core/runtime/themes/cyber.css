@@ -1,0 +1,131 @@
+body[data-visual-style=cyber] {
+  --visual-signature: "cyber";
+  --radius: 0px;
+  --image-radius: 0px;
+  --motion-duration: 220ms;
+  --motion-ease: cubic-bezier(.16, 1, .3, 1);
+  --motion-shift: 8px;
+  background-image: var(--background-image,
+    linear-gradient(#28445c2e 1px, transparent 1px),
+    linear-gradient(90deg, #28445c2e 1px, transparent 1px));
+  background-size: 32px 32px, 32px 32px;
+}
+body[data-visual-style=cyber][data-has-background=true] { background-size: cover; background-repeat: no-repeat; background-position: center; }
+body[data-visual-style=cyber] .screen {
+  max-inline-size: 62rem;
+  border: 1px solid var(--border);
+  box-shadow: inset 0 0 0 1px #0e9f8814;
+}
+body[data-visual-style=cyber] .screen::before {
+  content: "NEXUS / IDENTITY SCAN                         ● ONLINE";
+  display: block;
+  white-space: pre;
+  overflow: hidden;
+  margin: calc(var(--padding) * -1) calc(var(--padding) * -1) 22px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  color: var(--primary);
+  background: color-mix(in srgb, var(--surface) 85%, var(--background));
+  font: 10px/1.4 var(--heading-font);
+}
+body[data-visual-style=cyber] h1 {
+  font-family: var(--heading-font);
+  letter-spacing: -.045em;
+}
+body[data-visual-style=cyber] h1::after { content: "_"; color: var(--primary); }
+body[data-visual-style=cyber] .meta,
+body[data-visual-style=cyber] .question-progress { font-family: var(--heading-font); letter-spacing: .04em; }
+body[data-visual-style=cyber] button {
+  border: 1px solid var(--primary);
+  border-radius: 0;
+  font-family: var(--heading-font);
+  letter-spacing: .03em;
+}
+body[data-visual-style=cyber] .primary { box-shadow: inset 0 -3px #0002; }
+body[data-visual-style=cyber] .option {
+  border: 1px solid var(--border);
+  border-radius: 0;
+  background: color-mix(in srgb, var(--surface) 90%, var(--background));
+}
+body[data-visual-style=cyber] .option:has(input:checked) {
+  border-color: var(--primary);
+  box-shadow: inset 3px 0 var(--primary);
+}
+body[data-visual-style=cyber] .option[data-index]::after {
+  border: 1px solid var(--border);
+  border-radius: 0;
+  font-family: var(--heading-font);
+}
+body[data-visual-style=cyber] .quiz-front-copy > .meta {
+  border: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+  font-family: var(--heading-font);
+}
+body[data-visual-style=cyber] .cover-frame { border: 1px solid var(--border); padding: 6px; background: var(--background); }
+body[data-visual-style=cyber] progress { block-size: 8px; border: 1px solid var(--border); background: var(--background); }
+body[data-visual-style=cyber] progress::-webkit-progress-value {
+  background: repeating-linear-gradient(90deg, var(--primary) 0 14px, transparent 14px 16px);
+}
+body[data-visual-style=cyber] .dimension-spectrum {
+  border: 1px solid var(--border);
+  border-radius: 0;
+  background: var(--background);
+}
+body[data-visual-style=cyber] .dimension-fill {
+  background: repeating-linear-gradient(90deg, var(--primary) 0 10px, var(--secondary) 10px 12px);
+}
+body[data-visual-style=cyber] .report-match,
+body[data-visual-style=cyber] .story-stat,
+body[data-visual-style=cyber] .story-ending-tag {
+  border: 1px solid var(--primary);
+  border-radius: 0;
+  background: transparent;
+  font-family: var(--heading-font);
+}
+body[data-visual-style=cyber] .story-hud { padding: 8px 10px; border: 1px solid var(--border); background: var(--background); }
+body[data-visual-style=cyber] .utility-field input,
+body[data-visual-style=cyber] .utility-stat {
+  border: 1px solid var(--border);
+  border-radius: 0;
+  background: var(--background);
+  font-family: var(--heading-font);
+}
+body[data-visual-style=cyber] .utility-total { font-family: var(--heading-font); letter-spacing: -.05em; }
+@keyframes cyber-scan-pulse {
+  0%, 100% { border-bottom-color: var(--border); }
+  50% { border-bottom-color: color-mix(in srgb, var(--primary) 75%, var(--border)); }
+}
+@keyframes cyber-cursor-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+@keyframes cyber-lock-in {
+  0% { opacity: 0; transform: translateX(-10px); box-shadow: 0 0 0 transparent; }
+  55% { opacity: 1; transform: translateX(0); box-shadow: 0 0 18px color-mix(in srgb, var(--primary) 50%, transparent), inset 0 0 8px color-mix(in srgb, var(--primary) 24%, transparent); }
+  100% { opacity: 1; transform: translateX(0); box-shadow: 0 0 0 transparent; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body[data-visual-style=cyber]:is([data-motion=gentle], [data-motion=immersive]) .screen::before {
+    animation: cyber-scan-pulse 3.6s ease-in-out infinite;
+  }
+  body[data-visual-style=cyber]:is([data-motion=gentle], [data-motion=immersive]) h1::after {
+    animation: cyber-cursor-blink 1.05s steps(2, end) infinite;
+  }
+  body[data-visual-style=cyber]:is([data-motion=gentle], [data-motion=immersive]) :is(.report-match, .story-ending-tag, .utility-grade) {
+    animation: cyber-lock-in 460ms var(--motion-ease) 90ms backwards;
+  }
+  body[data-visual-style=cyber]:is([data-motion=gentle], [data-motion=immersive]) .dimension-fill {
+    animation-duration: 560ms;
+    animation-timing-function: steps(10, end);
+  }
+}
+@media (hover: hover) {
+  body[data-visual-style=cyber]:not([data-motion=none]) .option:hover,
+  body[data-visual-style=cyber]:not([data-motion=none]) button:hover:not(:disabled, [aria-disabled=true]) {
+    box-shadow: 0 0 12px color-mix(in srgb, var(--primary) 24%, transparent);
+  }
+}
+@container (max-width: 520px) {
+  body[data-visual-style=cyber] .screen::before { font-size: 9px; letter-spacing: -.02em; }
+}

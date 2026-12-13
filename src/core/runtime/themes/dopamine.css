@@ -1,0 +1,143 @@
+body[data-visual-style=dopamine] {
+  --visual-signature: "dopamine";
+  --heading-weight: 900;
+  --motion-duration: 280ms;
+  --motion-ease: cubic-bezier(.34, 1.48, .64, 1);
+  --motion-spring: cubic-bezier(.34, 1.6, .64, 1);
+  --motion-shift: 14px;
+  background-image: var(--background-image,
+    linear-gradient(105deg, transparent 72%, color-mix(in srgb, var(--secondary) 16%, transparent) 72%));
+}
+body[data-visual-style=dopamine] .screen {
+  max-inline-size: 56rem;
+  border: 2px solid var(--text);
+  border-radius: 8px;
+  box-shadow: 7px 7px 0 var(--text);
+}
+body[data-visual-style=dopamine] .screen > * { position: relative; z-index: 1; }
+body[data-visual-style=dopamine] .screen::after {
+  content: "✳";
+  position: absolute;
+  z-index: 0;
+  inset-inline-end: 18px;
+  inset-block-start: 12px;
+  color: var(--secondary);
+  font-size: 2.5rem;
+  line-height: 1;
+  transform: rotate(12deg);
+  pointer-events: none;
+}
+body[data-visual-style=dopamine] .screen-question::after,
+body[data-visual-style=dopamine] .screen-story::after,
+body[data-visual-style=dopamine] .screen-utility::after {
+  content: none;
+}
+body[data-visual-style=dopamine] h1 {
+  font-size: clamp(2.2rem, 1.4rem + 4vw, 4.4rem);
+  font-weight: 900;
+  letter-spacing: -.06em;
+  line-height: 1;
+}
+body[data-visual-style=dopamine] .quiz-front-copy > .meta {
+  display: inline-block;
+  border: 2px solid var(--text);
+  border-radius: 0;
+  background: var(--secondary);
+  color: var(--surface);
+  font-weight: 800;
+  transform: rotate(-2deg);
+}
+body[data-visual-style=dopamine] button {
+  border: 2px solid var(--text);
+  border-radius: 4px;
+  box-shadow: 4px 4px 0 var(--text);
+  font-weight: 800;
+}
+body[data-visual-style=dopamine] button:active:not(:disabled) {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--text);
+}
+body[data-visual-style=dopamine] .primary { border-color: var(--text); }
+body[data-visual-style=dopamine] .option {
+  border: 2px solid var(--text);
+  border-radius: 5px;
+  background: var(--surface);
+  box-shadow: 3px 3px 0 color-mix(in srgb, var(--text) 65%, transparent);
+}
+body[data-visual-style=dopamine] .option:nth-child(even) { transform: rotate(.4deg); }
+body[data-visual-style=dopamine] .option:has(input:checked) {
+  border-color: var(--text);
+  background: color-mix(in srgb, var(--secondary) 18%, var(--surface));
+  box-shadow: 4px 4px 0 var(--text);
+}
+body[data-visual-style=dopamine] .option[data-index]::after { border: 2px solid var(--text); border-radius: 0; }
+body[data-visual-style=dopamine] .cover-frame {
+  border: 2px solid var(--text);
+  box-shadow: 5px 5px 0 var(--secondary);
+  transform: rotate(-1deg);
+}
+body[data-visual-style=dopamine] progress { block-size: 12px; border: 2px solid var(--text); background: var(--surface); }
+body[data-visual-style=dopamine] .report-match,
+body[data-visual-style=dopamine] .story-stat,
+body[data-visual-style=dopamine] .story-ending-tag {
+  border: 2px solid var(--text);
+  border-radius: 0;
+  box-shadow: 3px 3px 0 var(--text);
+}
+body[data-visual-style=dopamine] .dimension-spectrum {
+  border: 2px solid var(--text);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 var(--text);
+}
+body[data-visual-style=dopamine] .utility-field input,
+body[data-visual-style=dopamine] .utility-stat {
+  border: 2px solid var(--text);
+  border-radius: 0;
+  background: var(--surface);
+}
+@keyframes dopamine-sticker-slap {
+  0% { opacity: 0; transform: scale(1.22) rotate(-6deg) translateY(-8px); }
+  55% { opacity: 1; transform: scale(.94) rotate(2deg) translateY(2px); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg) translateY(0); }
+}
+@keyframes dopamine-chip-pop {
+  0% { opacity: 0; transform: scale(.65) rotate(-5deg); }
+  65% { opacity: 1; transform: scale(1.06) rotate(1.5deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+@keyframes dopamine-star-pop {
+  0% { opacity: 0; transform: scale(0) rotate(-90deg); }
+  70% { opacity: 1; transform: scale(1.18) rotate(20deg); }
+  100% { opacity: 1; transform: scale(1) rotate(12deg); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body[data-visual-style=dopamine]:is([data-motion=gentle], [data-motion=immersive]) .screen::after {
+    animation: dopamine-star-pop 480ms var(--motion-spring) 80ms backwards;
+  }
+  body[data-visual-style=dopamine]:is([data-motion=gentle], [data-motion=immersive]) :is(.report-match, .story-ending-tag, .utility-grade) {
+    animation: dopamine-sticker-slap 460ms var(--motion-spring) 90ms backwards;
+  }
+  body[data-visual-style=dopamine]:is([data-motion=gentle], [data-motion=immersive]) .keywords li {
+    animation-name: dopamine-chip-pop;
+    animation-duration: 380ms;
+    animation-timing-function: var(--motion-spring);
+  }
+  body[data-visual-style=dopamine]:is([data-motion=gentle], [data-motion=immersive]) .dimension-fill {
+    animation-duration: 500ms;
+    animation-timing-function: cubic-bezier(.34, 1.28, .64, 1);
+  }
+}
+@media (hover: hover) {
+  body[data-visual-style=dopamine]:not([data-motion=none]) button:hover:not(:disabled, [aria-disabled=true]) {
+    transform: translate(-1.5px, -1.5px);
+    box-shadow: 5.5px 5.5px 0 var(--text);
+  }
+  body[data-visual-style=dopamine]:not([data-motion=none]) .option:hover {
+    transform: translate(-1px, -1px);
+    box-shadow: 4.5px 4.5px 0 var(--text);
+  }
+}
+@container (max-width: 520px) {
+  body[data-visual-style=dopamine] .option:nth-child(even) { transform: none; }
+  body[data-visual-style=dopamine] .screen::after { font-size: 1.7rem; }
+}

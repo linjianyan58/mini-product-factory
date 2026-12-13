@@ -1,0 +1,15 @@
+import base from './base.css?raw'
+import archive from './archive.css?raw'
+import editorial from './editorial.css?raw'
+import illustrated from './illustrated.css?raw'
+import modern from './modern.css?raw'
+import kinfolk from './kinfolk.css?raw'
+import pixel from './pixel.css?raw'
+import tarot from './tarot.css?raw'
+import dopamine from './dopamine.css?raw'
+import botanical from './botanical.css?raw'
+import cyber from './cyber.css?raw'
+import tabletop from './tabletop.css?raw'
+import codex from './codex.css?raw'
+
+export const visualStyles = [base, archive, editorial, illustrated, modern, kinfolk, pixel, tarot, dopamine, botanical, cyber, tabletop, codex].join('\n')

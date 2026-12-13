@@ -1,0 +1,97 @@
+[
+  {
+    "id": "archive", "name": "东方复古神秘风", "styleId": "archive",
+    "primary": "#a83e2b", "secondary": "#dfb583", "background": "#1c1513",
+    "textColor": "#f5e9d7", "surface": "#291f1c", "buttonText": "#fff8ed", "border": "#7a5843",
+    "radius": 6, "fontSize": 16, "font": "sans", "card": "border", "button": "solid",
+    "resultCard": "frame", "backgroundImage": "", "mobileBackgroundImage": "", "coverLayout": "framed",
+    "tokens": { "headingFont": "serif", "pageWidth": 1024, "contentPadding": 40, "lineHeight": 1.75, "texture": "aura", "shadow": "soft", "motion": "immersive" }
+  },
+  {
+    "id": "editorial", "name": "杂志编辑设计风", "styleId": "editorial",
+    "primary": "#7c2636", "secondary": "#6d4850", "background": "#f4efe8",
+    "textColor": "#281d21", "surface": "#fffdf9", "buttonText": "#ffffff", "border": "#bdaab0",
+    "radius": 3, "fontSize": 16, "font": "sans", "card": "border", "button": "outline",
+    "resultCard": "frame", "backgroundImage": "", "mobileBackgroundImage": "", "coverLayout": "full",
+    "tokens": { "presentation": "editorial", "headingFont": "serif", "pageWidth": 880, "contentPadding": 42, "lineHeight": 1.76, "texture": "paper" }
+  },
+  {
+    "id": "illustrated", "name": "可爱插画风", "styleId": "illustrated",
+    "primary": "#91385c", "secondary": "#734663", "background": "#fbf1ec",
+    "textColor": "#3c2734", "surface": "#fffcf9", "buttonText": "#ffffff", "border": "#cbaab8",
+    "radius": 18, "fontSize": 16, "font": "sans", "card": "soft", "button": "solid",
+    "resultCard": "plain", "backgroundImage": "", "mobileBackgroundImage": "", "coverLayout": "full",
+    "tokens": { "presentation": "illustrated", "pageWidth": 900, "imageRadius": 14, "lineHeight": 1.72, "tabStyle": "filled", "texture": "dots", "shadow": "soft" }
+  },
+  {
+    "id": "modern", "name": "极简现代风", "styleId": "modern",
+    "primary": "#1d1d1f", "secondary": "#4c4c52", "background": "#f1f1f3",
+    "textColor": "#161618", "surface": "#ffffff", "buttonText": "#ffffff", "border": "#a6a6ad",
+    "radius": 8, "fontSize": 16, "font": "sans", "card": "flat", "button": "solid",
+    "resultCard": "plain", "backgroundImage": "", "mobileBackgroundImage": "", "coverLayout": "full"
+  },
+  {
+    "id": "kinfolk", "name": "日系杂志编辑风", "styleId": "kinfolk",
+    "primary": "#334754", "secondary": "#4c5b66", "background": "#ebe6da",
+    "textColor": "#282724", "surface": "#fdf9f0", "buttonText": "#fff9ed", "border": "#aea08a",
+    "radius": 2, "fontSize": 16, "font": "sans", "card": "border", "button": "outline",
+    "resultCard": "plain", "backgroundImage": "", "mobileBackgroundImage": "", "coverLayout": "full",
+    "tokens": { "presentation": "editorial", "headingFont": "serif", "headingWeight": 600, "pageWidth": 940, "contentPadding": 42, "cardGap": 14, "texture": "paper", "lineHeight": 1.8 }
+  },
+  {
+    "id": "pixel", "name": "复古游戏像素风", "styleId": "pixel",
+    "primary": "#3a3678", "secondary": "#4a486e", "background": "#dcdbe8",
+    "textColor": "#222038", "surface": "#f3f2fb", "buttonText": "#ffffff", "border": "#6f6b8e",
+    "radius": 0, "fontSize": 15, "font": "sans", "card": "border", "button": "solid",
+    "resultCard": "frame", "backgroundImage": "", "mobileBackgroundImage": "", "coverLayout": "framed",
+    "tokens": { "headingFont": "mono", "headingWeight": 800, "pageWidth": 704, "cardGap": 10, "imageRadius": 0, "texture": "tiles", "shadow": "offset", "progressStyle": "square", "motion": "gentle" }
+  },
+  {
+    "id": "tarot", "name": "星夜塔罗玄学风", "styleId": "tarot",
+    "primary": "#b88a44", "secondary": "#d8b979", "background": "#13111c",
+    "textColor": "#efe9f7", "surface": "#1d192b", "buttonText": "#13111c", "border": "#584a70",
+    "radius": 8, "fontSize": 16, "font": "serif", "card": "border", "button": "solid",
+    "resultCard": "frame", "backgroundImage": "", "mobileBackgroundImage": "", "coverLayout": "framed",
+    "tokens": { "presentation": "editorial", "headingFont": "serif", "headingWeight": 700, "pageWidth": 900, "contentPadding": 40, "lineHeight": 1.78, "texture": "aura", "shadow": "soft", "motion": "immersive" }
+  },
+  {
+    "id": "dopamine", "name": "多巴胺波普撞色风", "styleId": "dopamine",
+    "primary": "#d9381e", "secondary": "#1d4ed8", "background": "#fff6e5",
+    "textColor": "#1a1714", "surface": "#ffffff", "buttonText": "#ffffff", "border": "#1a1714",
+    "radius": 14, "fontSize": 16, "font": "sans", "card": "border", "button": "solid",
+    "resultCard": "frame", "backgroundImage": "", "mobileBackgroundImage": "", "coverLayout": "framed",
+    "tokens": { "presentation": "illustrated", "headingFont": "sans", "headingWeight": 800, "pageWidth": 880, "contentPadding": 36, "cardGap": 14, "imageRadius": 10, "tabStyle": "filled", "texture": "dots", "shadow": "offset" }
+  },
+  {
+    "id": "botanical", "name": "莫兰迪疗愈自然风", "styleId": "botanical",
+    "primary": "#2f5d48", "secondary": "#557163", "background": "#ecf1ec",
+    "textColor": "#1f2b25", "surface": "#fbfdfb", "buttonText": "#ffffff", "border": "#a4b8ac",
+    "radius": 16, "fontSize": 16, "font": "sans", "card": "soft", "button": "solid",
+    "resultCard": "plain", "backgroundImage": "", "mobileBackgroundImage": "", "coverLayout": "full",
+    "tokens": { "presentation": "standard", "headingFont": "serif", "headingWeight": 600, "pageWidth": 880, "contentPadding": 38, "cardGap": 14, "imageRadius": 12, "tabStyle": "filled", "texture": "aura", "shadow": "soft" }
+  },
+  {
+    "id": "cyber", "name": "霓虹终端科技风", "styleId": "cyber",
+    "primary": "#0e9f88", "secondary": "#38bdf8", "background": "#0b1118",
+    "textColor": "#e2f1f8", "surface": "#121c27", "buttonText": "#071015", "border": "#28445c",
+    "radius": 4, "fontSize": 15, "font": "sans", "card": "border", "button": "solid",
+    "resultCard": "frame", "backgroundImage": "", "mobileBackgroundImage": "", "coverLayout": "framed",
+    "tokens": { "presentation": "instrument", "headingFont": "mono", "headingWeight": 700, "pageWidth": 940, "contentPadding": 36, "cardGap": 12, "imageRadius": 2, "inputStyle": "outline", "progressStyle": "square", "texture": "grid", "shadow": "soft" }
+  },
+  {
+    "id": "tabletop", "name": "轻量桌游风", "styleId": "tabletop",
+    "primary": "#1f5a44", "secondary": "#c77728", "background": "#ebe3d2",
+    "textColor": "#231d16", "surface": "#fcf8ee", "buttonText": "#fffaf0", "border": "#9b896f",
+    "radius": 14, "fontSize": 16, "font": "sans", "card": "border", "button": "solid",
+    "resultCard": "frame", "backgroundImage": "", "mobileBackgroundImage": "", "coverLayout": "framed",
+    "tokens": { "presentation": "illustrated", "headingFont": "serif", "headingWeight": 700, "pageWidth": 880, "contentPadding": 34, "cardGap": 12, "imageRadius": 10, "tabStyle": "filled", "texture": "paper", "shadow": "offset", "motion": "gentle" }
+  },
+  {
+    "id": "codex", "name": "创意人格图鉴风", "styleId": "codex",
+    "primary": "#2648a6", "secondary": "#d1553b", "background": "#f6f2e8",
+    "textColor": "#1b2130", "surface": "#fffdf8", "buttonText": "#ffffff", "border": "#b5b0a2",
+    "radius": 6, "fontSize": 15, "font": "sans", "card": "border", "button": "solid",
+    "resultCard": "frame", "backgroundImage": "", "mobileBackgroundImage": "", "coverLayout": "framed",
+    "tokens": { "presentation": "editorial", "headingFont": "mono", "headingWeight": 700, "pageWidth": 920, "contentPadding": 36, "cardGap": 12, "imageRadius": 4, "progressStyle": "square", "texture": "grid", "shadow": "soft", "motion": "gentle" }
+  }
+]

@@ -1,0 +1,111 @@
+body[data-visual-style=kinfolk] {
+  --visual-signature: "kinfolk";
+  --heading-weight: 500;
+  --motion-duration: 520ms;
+  --motion-ease: cubic-bezier(.22, 1, .36, 1);
+  --motion-shift: 8px;
+  --motion-stagger: 60ms;
+  background-image: var(--background-image, linear-gradient(120deg, #ffffff24, transparent 55%));
+}
+body[data-visual-style=kinfolk] .screen {
+  max-inline-size: 60rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding-block: clamp(26px, 6vw, 64px);
+}
+body[data-visual-style=kinfolk] .screen-intro .quiz-front { align-items: start; }
+body[data-visual-style=kinfolk] .screen-intro .quiz-front-copy { border-top: 1px solid var(--border); padding-top: 30px; }
+body[data-visual-style=kinfolk] h1 {
+  font-weight: 500;
+  font-size: clamp(2rem, 1.4rem + 2.5vw, 3.6rem);
+  letter-spacing: .065em;
+  line-height: 1.32;
+}
+body[data-visual-style=kinfolk] .copy { line-height: 1.95; max-inline-size: 54ch; }
+body[data-visual-style=kinfolk] .cover-frame {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  border-radius: 46% 46% var(--image-radius) var(--image-radius) / 15% 15% var(--image-radius) var(--image-radius);
+}
+body[data-visual-style=kinfolk] .quiz-front-copy > .meta {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 0;
+  color: var(--secondary);
+  letter-spacing: .12em;
+}
+body[data-visual-style=kinfolk] button {
+  border: 0;
+  border-bottom: 1px solid var(--primary);
+  border-radius: 0;
+  background: transparent;
+  color: var(--primary);
+  padding-inline: 0;
+  font-weight: 500;
+}
+body[data-visual-style=kinfolk] .option {
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 0;
+}
+body[data-visual-style=kinfolk] .option:has(input:checked) {
+  color: var(--primary);
+  background: color-mix(in srgb, var(--secondary) 6%, transparent);
+}
+body[data-visual-style=kinfolk] .option[data-index]::after { border-radius: 0; background: transparent; }
+body[data-visual-style=kinfolk] progress { block-size: 2px; }
+body[data-visual-style=kinfolk] .question-header { padding-inline: clamp(0px, 5vw, 52px); }
+body[data-visual-style=kinfolk] .dimension-spectrum { border: 0; background: transparent; padding-inline: 0; }
+body[data-visual-style=kinfolk] .story-hud { border: 0; border-bottom: 1px solid var(--border); }
+body[data-visual-style=kinfolk] .story-stat {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 0;
+}
+body[data-visual-style=kinfolk] .story-prose { line-height: 2; max-inline-size: 58ch; }
+body[data-visual-style=kinfolk] .utility-field input {
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 0;
+}
+body[data-visual-style=kinfolk] .utility-stat {
+  border: 0;
+  border-top: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 0;
+}
+@keyframes kinfolk-film-develop {
+  0% { opacity: 0; filter: blur(4px); transform: scale(1.03); }
+  100% { opacity: 1; filter: blur(0); transform: scale(1); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body[data-visual-style=kinfolk]:is([data-motion=gentle], [data-motion=immersive]) .cover-frame .cover {
+    animation: kinfolk-film-develop 760ms cubic-bezier(.22, 1, .36, 1) backwards;
+  }
+  body[data-visual-style=kinfolk]:is([data-motion=gentle], [data-motion=immersive]) .dimension-fill {
+    animation-duration: 820ms;
+  }
+  body[data-visual-style=kinfolk]:is([data-motion=gentle], [data-motion=immersive]) :is(.report-match, .story-ending-tag, .utility-grade) {
+    animation-duration: 620ms;
+    animation-timing-function: cubic-bezier(.22, 1, .36, 1);
+  }
+  body[data-visual-style=kinfolk]:is([data-motion=gentle], [data-motion=immersive]) .save-cta::after {
+    content: none;
+  }
+}
+@container (min-width: 700px) {
+  body[data-visual-style=kinfolk] .story-hud { padding-inline: 12%; }
+}
+@container (max-width: 520px) {
+  body[data-visual-style=kinfolk] .screen-intro .quiz-front { grid-template-columns: minmax(0, 1fr); }
+  body[data-visual-style=kinfolk] .question-header { padding-inline: 0; }
+}

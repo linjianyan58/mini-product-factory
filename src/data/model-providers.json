@@ -1,0 +1,10 @@
+{
+  "text": {
+    "agnes": { "endpoint": "https://api.agnes-ai.cn/v1/chat/completions", "models": ["agnes-3.0-flash", "agnes-2.5-flash"] },
+    "deepseek": { "endpoint": "https://api.deepseek.com/chat/completions", "models": ["deepseek-flash", "deepseek-v4-pro"] },
+    "mimo": { "endpoint": "https://api.xiaomimimo.com/v1/chat/completions", "models": ["mimo-v2.6-flash", "mimo-v2.6-pro", "mimo-v2.6-pro-ultraspeed"] }
+  },
+  "image": {
+    "agnes": { "endpoint": "https://api.agnes-ai.cn/v1/images/generations", "models": ["agnes-image-2.5-flash", "agnes-image-2.1-flash"] }
+  }
+}

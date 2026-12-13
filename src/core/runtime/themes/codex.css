@@ -1,0 +1,109 @@
+body[data-visual-style=codex] {
+  --visual-signature: "codex";
+  --heading-weight: 700;
+  --motion-duration: 260ms;
+  --motion-ease: cubic-bezier(.16, 1, .3, 1);
+  --motion-spring: cubic-bezier(.34, 1.4, .64, 1);
+  --motion-shift: 10px;
+  background-image: var(--background-image,
+    linear-gradient(to right, color-mix(in srgb, var(--primary) 10%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--primary) 10%, transparent) 1px, transparent 1px));
+  background-size: 24px 24px;
+}
+body[data-visual-style=codex][data-has-background=true] { background-size: cover; background-repeat: no-repeat; background-position: center; }
+body[data-visual-style=codex] .screen {
+  max-inline-size: 56rem;
+  border: 1.5px solid var(--text);
+  border-radius: 8px;
+  box-shadow: 0 14px 34px -16px rgba(27, 33, 48, .18);
+}
+body[data-visual-style=codex] .screen::before {
+  content: "ARCHETYPE CODEX  //  SPECIMEN INDEX";
+  display: block;
+  margin: calc(var(--padding) * -1) calc(var(--padding) * -1) 22px;
+  padding: 8px 14px;
+  border-bottom: 1.5px solid var(--text);
+  background: color-mix(in srgb, var(--primary) 10%, var(--surface));
+  color: var(--primary);
+  font: 700 11px/1.4 var(--heading-font);
+  letter-spacing: .1em;
+}
+body[data-visual-style=codex] h1 {
+  font-family: var(--font);
+  font-weight: 800;
+  letter-spacing: -.03em;
+}
+body[data-visual-style=codex] .quiz-front-copy > .meta,
+body[data-visual-style=codex] .question-progress {
+  font-family: var(--heading-font);
+  letter-spacing: .04em;
+}
+body[data-visual-style=codex] .cover-frame {
+  border: 1.5px solid var(--text);
+  padding: 6px;
+  background: var(--surface);
+  box-shadow: 4px 4px 0 color-mix(in srgb, var(--primary) 26%, transparent);
+}
+body[data-visual-style=codex] button {
+  border: 1.5px solid var(--text);
+  border-radius: 6px;
+  font-family: var(--heading-font);
+}
+body[data-visual-style=codex] .primary {
+  background: var(--primary);
+  border-color: var(--text);
+  box-shadow: 3px 3px 0 color-mix(in srgb, var(--secondary) 70%, transparent);
+}
+body[data-visual-style=codex] .option {
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+}
+body[data-visual-style=codex] .option:has(input:checked) {
+  border-color: var(--primary);
+  box-shadow: inset 4px 0 0 var(--secondary);
+  background: color-mix(in srgb, var(--primary) 7%, var(--surface));
+}
+body[data-visual-style=codex] .option[data-index]::after {
+  border: 1px solid var(--primary);
+  border-radius: 3px;
+  font-family: var(--heading-font);
+  color: var(--primary);
+}
+body[data-visual-style=codex] .report-match,
+body[data-visual-style=codex] .story-ending-tag,
+body[data-visual-style=codex] .utility-grade {
+  border: 1.5px solid var(--primary);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--primary) 8%, var(--surface));
+  font-family: var(--heading-font);
+}
+body[data-visual-style=codex] .dimension-spectrum {
+  border: 1.5px solid var(--text);
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--background) 55%, var(--surface));
+}
+body[data-visual-style=codex] .keywords li {
+  border: 1px solid var(--primary);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--secondary) 10%, var(--surface));
+  font-family: var(--heading-font);
+}
+@keyframes codex-index-slide {
+  0% { opacity: 0; transform: translateX(-12px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body[data-visual-style=codex]:is([data-motion=gentle], [data-motion=immersive]) :is(.report-match, .story-ending-tag, .utility-grade) {
+    animation: codex-index-slide 340ms var(--motion-ease) 90ms backwards;
+  }
+  body[data-visual-style=codex]:is([data-motion=gentle], [data-motion=immersive]) .keywords li {
+    animation-name: codex-index-slide;
+  }
+}
+@media (hover: hover) {
+  body[data-visual-style=codex]:not([data-motion=none]) .primary:hover:not(:disabled, [aria-disabled=true]) {
+    transform: translate(-1px, -1px);
+    box-shadow: 4px 4px 0 color-mix(in srgb, var(--secondary) 80%, transparent);
+  }
+}

@@ -1,0 +1,47 @@
+:root {
+  --primary: #3b47d6;
+  --secondary: #6873e5;
+  --background: #f5f3ee;
+  --text: #1b1b21;
+  --surface: #ffffff;
+  --button-text: #ffffff;
+  --border: rgba(27, 27, 33, .14);
+  --muted: #666873;
+  --radius: 14px;
+  --size: 16px;
+  --font: system-ui, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --heading-font: var(--font);
+  --heading-weight: 700;
+  --body-weight: 400;
+  --line-height: 1.6;
+  --page-width: 680px;
+  --spacing: 24px;
+  --padding: 24px;
+  --gap: 14px;
+  --image-radius: 12px;
+}
+
+.room-join-box {
+  display: grid;
+  gap: 14px;
+}
+
+.room-join-field {
+  display: grid;
+  gap: 6px;
+}
+
+.room-join-field span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.room-join-field input {
+  padding: 11px 13px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 16px;
+}

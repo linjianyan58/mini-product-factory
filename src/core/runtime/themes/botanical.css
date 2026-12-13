@@ -1,0 +1,131 @@
+body[data-visual-style=botanical] {
+  --visual-signature: "botanical";
+  --heading-weight: 500;
+  --motion-duration: 380ms;
+  --motion-ease: cubic-bezier(.22, 1, .36, 1);
+  --motion-shift: 9px;
+  background-image: var(--background-image,
+    radial-gradient(ellipse at 95% 0%, #55716324, transparent 40%),
+    radial-gradient(ellipse at 0% 100%, #a4b8ac26, transparent 44%));
+}
+body[data-visual-style=botanical] .screen {
+  max-inline-size: 58rem;
+  border: 0;
+  background: color-mix(in srgb, var(--surface) 78%, transparent);
+  box-shadow: 0 24px 60px color-mix(in srgb, var(--secondary) 13%, transparent);
+}
+body[data-visual-style=botanical] .screen::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset-inline-end: 8%;
+  inset-block-start: 2%;
+  inline-size: min(23%, 145px);
+  block-size: clamp(105px, 24cqi, 180px);
+  border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent);
+  border-radius: 48% 52% 35% 65%;
+  transform: rotate(18deg);
+  pointer-events: none;
+}
+body[data-visual-style=botanical] .screen-question::before,
+body[data-visual-style=botanical] .screen-story::before,
+body[data-visual-style=botanical] .screen-utility::before { content: none; }
+body[data-visual-style=botanical] .screen > * { position: relative; z-index: 1; }
+body[data-visual-style=botanical] h1 { font-weight: 500; letter-spacing: .055em; line-height: 1.35; }
+body[data-visual-style=botanical] .copy { line-height: 1.9; }
+body[data-visual-style=botanical] .screen-intro .quiz-front { gap: clamp(24px, 5cqi, 48px); }
+body[data-visual-style=botanical] .cover-frame {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  border-radius: 42% 42% var(--image-radius) var(--image-radius) / 16% 16% var(--image-radius) var(--image-radius);
+}
+body[data-visual-style=botanical] .quiz-front-copy > .meta {
+  border: 0;
+  background: transparent;
+  padding-inline: 0;
+  color: var(--primary);
+}
+body[data-visual-style=botanical] button {
+  border: 1px solid var(--primary);
+  border-radius: 999px;
+  font-weight: 500;
+}
+body[data-visual-style=botanical] .primary {
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--primary) 16%, transparent);
+}
+body[data-visual-style=botanical] .option {
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--primary) 25%, var(--border));
+  border-radius: 0;
+  background: transparent;
+}
+body[data-visual-style=botanical] .option:has(input:checked) {
+  border-color: var(--primary);
+  background: color-mix(in srgb, var(--primary) 8%, transparent);
+}
+body[data-visual-style=botanical] .option[data-index]::after {
+  border: 1px solid var(--primary);
+  border-radius: 50% 50% 50% 0;
+  background: transparent;
+}
+body[data-visual-style=botanical] progress,
+body[data-visual-style=botanical] .dimension-track { block-size: 5px; }
+body[data-visual-style=botanical] .dimension-fill { background: var(--primary); }
+body[data-visual-style=botanical] .report-match,
+body[data-visual-style=botanical] .story-stat,
+body[data-visual-style=botanical] .story-ending-tag {
+  border: 0;
+  border-bottom: 1px solid var(--primary);
+  border-radius: 0;
+  background: transparent;
+}
+body[data-visual-style=botanical] .story-prose { line-height: 1.95; }
+body[data-visual-style=botanical] .utility-field input {
+  border: 0;
+  border-bottom: 1px solid var(--primary);
+  border-radius: 0;
+  background: transparent;
+}
+body[data-visual-style=botanical] .utility-stat {
+  border: 0;
+  border-top: 1px solid var(--primary);
+  border-radius: 0;
+  background: transparent;
+}
+body[data-visual-style=botanical] .dimension-spectrum { border: 0; background: transparent; }
+@keyframes botanical-leaf-sway {
+  0%, 100% { transform: rotate(18deg) translateY(0); }
+  50% { transform: rotate(21.5deg) translateY(-4px); }
+}
+@keyframes botanical-bloom {
+  0% { opacity: 0; transform: scale(.955) translateY(8px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes botanical-dew-in {
+  0% { opacity: 0; transform: translateY(8px) scale(.96); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body[data-visual-style=botanical]:is([data-motion=gentle], [data-motion=immersive]) .screen::before {
+    animation: botanical-leaf-sway 6.4s ease-in-out infinite;
+  }
+  body[data-visual-style=botanical]:is([data-motion=gentle], [data-motion=immersive]) .cover-frame {
+    animation: botanical-bloom 620ms cubic-bezier(.22, 1, .36, 1) backwards;
+  }
+  body[data-visual-style=botanical]:is([data-motion=gentle], [data-motion=immersive]) :is(.report-match, .story-ending-tag, .utility-grade) {
+    animation: botanical-dew-in 540ms cubic-bezier(.22, 1, .36, 1) 100ms backwards;
+  }
+  body[data-visual-style=botanical]:is([data-motion=gentle], [data-motion=immersive]) .dimension-fill {
+    animation-duration: 740ms;
+  }
+}
+@media (hover: hover) {
+  body[data-visual-style=botanical]:not([data-motion=none]) .primary:hover:not(:disabled, [aria-disabled=true]) {
+    box-shadow: 0 10px 22px color-mix(in srgb, var(--primary) 22%, transparent);
+  }
+}
+@container (max-width: 520px) {
+  body[data-visual-style=botanical] .screen-intro .quiz-front { grid-template-columns: minmax(0, 1fr); }
+  body[data-visual-style=botanical] .screen::before { inset-inline-end: 4%; inline-size: 18%; }
+}

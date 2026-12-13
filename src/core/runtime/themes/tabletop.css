@@ -1,0 +1,107 @@
+body[data-visual-style=tabletop] {
+  --visual-signature: "tabletop";
+  --heading-weight: 700;
+  --motion-duration: 300ms;
+  --motion-ease: cubic-bezier(.22, 1.2, .36, 1);
+  --motion-spring: cubic-bezier(.34, 1.48, .64, 1);
+  --motion-shift: 12px;
+  background-image: var(--background-image,
+    radial-gradient(circle at 18% 12%, color-mix(in srgb, var(--secondary) 16%, transparent), transparent 44%),
+    radial-gradient(circle at 86% 88%, color-mix(in srgb, var(--primary) 16%, transparent), transparent 46%),
+    repeating-linear-gradient(45deg, color-mix(in srgb, var(--border) 14%, transparent) 0 1px, transparent 1px 16px));
+}
+body[data-visual-style=tabletop][data-has-background=true] { background-size: cover; background-repeat: no-repeat; background-position: center; }
+body[data-visual-style=tabletop] .screen {
+  max-inline-size: 54rem;
+  border: 2px solid color-mix(in srgb, var(--text) 78%, var(--border));
+  border-radius: 18px;
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--border) 85%, var(--surface)), 0 7px 0 color-mix(in srgb, var(--text) 24%, transparent), 0 18px 36px -14px rgba(35, 29, 22, .22);
+}
+body[data-visual-style=tabletop] .screen::before {
+  content: "◆  TABLETOP DECK  ◆";
+  display: block;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1.5px dashed color-mix(in srgb, var(--secondary) 55%, var(--border));
+  color: var(--secondary);
+  font: 700 11px/1.3 var(--heading-font);
+  letter-spacing: .16em;
+  text-align: center;
+}
+body[data-visual-style=tabletop] h1 {
+  font-family: var(--heading-font);
+  letter-spacing: -.015em;
+}
+body[data-visual-style=tabletop] .cover-frame {
+  border: 2px solid color-mix(in srgb, var(--text) 72%, var(--border));
+  border-radius: 14px;
+  padding: 6px;
+  background: var(--background);
+  box-shadow: 4px 4px 0 color-mix(in srgb, var(--secondary) 45%, transparent);
+}
+body[data-visual-style=tabletop] button {
+  border: 2px solid color-mix(in srgb, var(--text) 78%, var(--border));
+  border-radius: 12px;
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--text) 65%, transparent);
+}
+body[data-visual-style=tabletop] button:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--text) 65%, transparent);
+}
+body[data-visual-style=tabletop] .option {
+  border: 2px solid color-mix(in srgb, var(--border) 88%, var(--text));
+  border-radius: 13px;
+  background: var(--surface);
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--border) 60%, transparent);
+}
+body[data-visual-style=tabletop] .option:has(input:checked) {
+  border-color: var(--primary);
+  background: color-mix(in srgb, var(--primary) 11%, var(--surface));
+  box-shadow: 0 3px 0 var(--primary);
+}
+body[data-visual-style=tabletop] .option[data-index]::after {
+  border: 1.5px solid var(--secondary);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--secondary) 12%, var(--surface));
+  color: var(--text);
+}
+body[data-visual-style=tabletop] .report-match,
+body[data-visual-style=tabletop] .story-ending-tag,
+body[data-visual-style=tabletop] .utility-grade {
+  border: 2px solid var(--primary);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--secondary) 14%, var(--surface));
+  box-shadow: 3px 3px 0 color-mix(in srgb, var(--primary) 38%, transparent);
+}
+body[data-visual-style=tabletop] .dimension-spectrum,
+body[data-visual-style=tabletop] .party-card {
+  border: 2px solid color-mix(in srgb, var(--border) 85%, var(--text));
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--background) 38%, var(--surface));
+}
+body[data-visual-style=tabletop] .dimension-fill {
+  background: linear-gradient(90deg, var(--secondary), var(--primary));
+}
+@keyframes tabletop-card-deal {
+  0% { opacity: 0; transform: translateY(14px) rotate(-2deg) scale(.96); }
+  65% { opacity: 1; transform: translateY(-2px) rotate(.5deg) scale(1.01); }
+  100% { opacity: 1; transform: translateY(0) rotate(0deg) scale(1); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body[data-visual-style=tabletop]:is([data-motion=gentle], [data-motion=immersive]) .screen {
+    animation: tabletop-card-deal 360ms var(--motion-ease) backwards;
+  }
+  body[data-visual-style=tabletop]:is([data-motion=gentle], [data-motion=immersive]) :is(.report-match, .story-ending-tag, .utility-grade) {
+    animation: tabletop-card-deal 440ms var(--motion-spring) 90ms backwards;
+  }
+}
+@media (hover: hover) {
+  body[data-visual-style=tabletop]:not([data-motion=none]) button:hover:not(:disabled, [aria-disabled=true]) {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 0 color-mix(in srgb, var(--text) 65%, transparent);
+  }
+  body[data-visual-style=tabletop]:not([data-motion=none]) .option:hover {
+    transform: translateY(-1px);
+    border-color: var(--secondary);
+  }
+}

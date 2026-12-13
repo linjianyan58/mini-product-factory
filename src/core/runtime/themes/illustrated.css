@@ -1,0 +1,128 @@
+body[data-visual-style=illustrated] {
+  --visual-signature: "illustrated";
+  --heading-weight: 800;
+  --motion-duration: 310ms;
+  --motion-ease: cubic-bezier(.34, 1.45, .64, 1);
+  --motion-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --motion-shift: 12px;
+  background-image: var(--background-image,
+    radial-gradient(circle at 12% 18%, color-mix(in srgb, var(--secondary) 18%, transparent) 0 70px, transparent 71px),
+    radial-gradient(circle at 92% 82%, color-mix(in srgb, var(--primary) 10%, transparent) 0 110px, transparent 111px));
+}
+body[data-visual-style=illustrated] .screen {
+  max-inline-size: 54rem;
+  border: 2px solid var(--text);
+  border-radius: 28px 20px 30px 22px;
+  box-shadow: 5px 5px 0 color-mix(in srgb, var(--secondary) 48%, transparent);
+}
+body[data-visual-style=illustrated] .screen > * { position: relative; z-index: 1; }
+body[data-visual-style=illustrated] .screen::after {
+  content: "✿";
+  position: absolute;
+  z-index: 0;
+  inset-block-start: 12px;
+  inset-inline-end: 18px;
+  color: var(--primary);
+  font-size: 1.7rem;
+  transform: rotate(12deg);
+  pointer-events: none;
+}
+body[data-visual-style=illustrated] .screen-start::after,
+body[data-visual-style=illustrated] .screen-question::after,
+body[data-visual-style=illustrated] .screen-story::after,
+body[data-visual-style=illustrated] .screen-result::after,
+body[data-visual-style=illustrated] .screen-utility::after { content: none; }
+body[data-visual-style=illustrated] .screen-intro .quiz-front { gap: clamp(20px, 4cqi, 38px); }
+body[data-visual-style=illustrated] h1 { letter-spacing: -.035em; }
+body[data-visual-style=illustrated] .quiz-front-copy > .meta {
+  border: 1.5px solid var(--text);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--secondary) 16%, var(--surface));
+  font-weight: 700;
+  transform: rotate(-1deg);
+}
+body[data-visual-style=illustrated] button {
+  border: 1.5px solid var(--text);
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 var(--text);
+}
+body[data-visual-style=illustrated] button:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--text);
+}
+body[data-visual-style=illustrated] .primary { border-color: var(--text); }
+body[data-visual-style=illustrated] .option {
+  border: 1.5px solid var(--text);
+  border-radius: 18px 14px 20px 15px;
+  background: var(--surface);
+}
+body[data-visual-style=illustrated] .option:has(input:checked) {
+  border-color: var(--text);
+  background: color-mix(in srgb, var(--primary) 15%, var(--surface));
+  box-shadow: 3px 3px 0 var(--text);
+}
+body[data-visual-style=illustrated] .option[data-index]::after {
+  border: 1px solid var(--text);
+  border-radius: 50%;
+}
+body[data-visual-style=illustrated] .cover-frame {
+  border: 1.5px solid var(--text);
+  border-radius: 25px 16px 27px 18px;
+  transform: rotate(-1deg);
+}
+body[data-visual-style=illustrated] progress { block-size: 10px; border: 1px solid var(--text); background: var(--surface); }
+body[data-visual-style=illustrated] .dimension-spectrum,
+body[data-visual-style=illustrated] .report-match {
+  border: 1.5px solid var(--text);
+  border-radius: 22px;
+}
+body[data-visual-style=illustrated] .story-stat,
+body[data-visual-style=illustrated] .story-ending-tag { border: 1.5px solid var(--text); }
+body[data-visual-style=illustrated] .story-choices button { text-align: start; }
+body[data-visual-style=illustrated] .utility-field input,
+body[data-visual-style=illustrated] .utility-stat {
+  border: 1.5px solid var(--text);
+  border-radius: 15px;
+  background: var(--surface);
+}
+@keyframes illustrated-tilt-in {
+  0% { opacity: 0; transform: rotate(-4.5deg) scale(.93) translateY(10px); }
+  65% { opacity: 1; transform: rotate(.5deg) scale(1.02) translateY(-2px); }
+  100% { opacity: 1; transform: rotate(-1deg) scale(1) translateY(0); }
+}
+@keyframes illustrated-jelly-pop {
+  0% { opacity: 0; transform: scale(.82, 1.12) translateY(6px); }
+  55% { opacity: 1; transform: scale(1.06, .95) translateY(-2px); }
+  100% { opacity: 1; transform: scale(1, 1) translateY(0); }
+}
+@keyframes illustrated-flower-sway {
+  0% { opacity: 0; transform: scale(.4) rotate(-24deg); }
+  65% { opacity: 1; transform: scale(1.12) rotate(18deg); }
+  100% { opacity: 1; transform: scale(1) rotate(12deg); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body[data-visual-style=illustrated]:is([data-motion=gentle], [data-motion=immersive]) .screen::after {
+    animation: illustrated-flower-sway 560ms var(--motion-spring) 120ms backwards;
+  }
+  body[data-visual-style=illustrated]:is([data-motion=gentle], [data-motion=immersive]) .cover-frame {
+    animation: illustrated-tilt-in 520ms var(--motion-spring) 40ms backwards;
+  }
+  body[data-visual-style=illustrated]:is([data-motion=gentle], [data-motion=immersive]) :is(.report-match, .story-ending-tag, .utility-grade) {
+    animation: illustrated-jelly-pop 480ms var(--motion-spring) 100ms backwards;
+  }
+  body[data-visual-style=illustrated]:is([data-motion=gentle], [data-motion=immersive]) .keywords li {
+    animation-name: illustrated-jelly-pop;
+    animation-duration: 420ms;
+    animation-timing-function: var(--motion-spring);
+  }
+}
+@media (hover: hover) {
+  body[data-visual-style=illustrated]:not([data-motion=none]) button:hover:not(:disabled, [aria-disabled=true]) {
+    transform: translate(-1px, -1px);
+    box-shadow: 3px 3px 0 var(--text);
+  }
+}
+@container (max-width: 520px) {
+  body[data-visual-style=illustrated] .screen-intro .quiz-front { grid-template-columns: minmax(0, 1fr); }
+  body[data-visual-style=illustrated] .screen::after { inset-block-start: 8px; inset-inline-end: 10px; }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "mini-product-factory",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.12.0"},
+  "scripts": {
+    "runtime": "node scripts/build-runtime.mjs",
+    "dev": "npm run runtime && vite --host 127.0.0.1",
+    "build": "npm run runtime && tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "start": "node --env-file-if-exists=.env.server scripts/serve.mjs",
+    "test": "npm run runtime && vitest run src",
+    "test:themes": "node scripts/theme-visual-browser.mjs",
+    "test:server": "node scripts/server-test.mjs",
+    "test:browser": "node scripts/browser-test.mjs && node scripts/engine-browser.mjs && node scripts/v3-browser.mjs && node scripts/theme-visual-browser.mjs"
+  },
+  "dependencies": {"lucide-react":"^0.468.0","react":"^18.3.1","react-dom":"^18.3.1","zod":"^4.6.7"},
+  "devDependencies": {"@types/react":"^18.3.0","@types/react-dom":"^18.3.0","esbuild":"^0.25.0","playwright-core":"^1.51.0","typescript":"~5.7.2","vite":"^6.4.0","vitest":"^5.1.1"}
+}

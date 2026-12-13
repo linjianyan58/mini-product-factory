@@ -1,0 +1,13 @@
+body[data-visual-style] { --visual-signature: "custom"; }
+body[data-visual-style] .screen { isolation: isolate; }
+body[data-visual-style] .screen::before,
+body[data-visual-style] .screen::after { pointer-events: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0s !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0s !important;
+  }
+}

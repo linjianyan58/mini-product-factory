@@ -1,0 +1,126 @@
+body[data-visual-style=editorial] {
+  --visual-signature: "editorial";
+  --heading-weight: 600;
+  --motion-duration: 260ms;
+  --motion-ease: cubic-bezier(.2, .8, .2, 1);
+  --motion-spring: cubic-bezier(.2, .8, .2, 1);
+  --motion-shift: 7px;
+}
+body[data-visual-style=editorial] .screen {
+  max-inline-size: 62rem;
+  border: 0;
+  border-block: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+}
+body[data-visual-style=editorial] .screen-intro { border-top: 4px solid var(--primary); }
+body[data-visual-style=editorial] .screen-intro .quiz-front { gap: clamp(28px, 5cqi, 54px); }
+body[data-visual-style=editorial] h1 {
+  font-size: clamp(2.2rem, 1.4rem + 4vw, 4.6rem);
+  letter-spacing: -.035em;
+  line-height: 1.02;
+}
+body[data-visual-style=editorial] h2 { font-family: var(--heading-font); }
+body[data-visual-style=editorial] .quiz-front-copy > .meta {
+  border: 0;
+  border-block: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 0;
+}
+body[data-visual-style=editorial] .screen-start .quiz-front-copy { border: 0; padding: 0; }
+body[data-visual-style=editorial] button { border-radius: 0; }
+body[data-visual-style=editorial] .primary {
+  border: 0;
+  border-bottom: 2px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  padding-inline: 2px;
+}
+body[data-visual-style=editorial] .secondary { border-color: var(--border); }
+body[data-visual-style=editorial] .option {
+  border: 0;
+  border-top: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 4px;
+}
+body[data-visual-style=editorial] .options .option:last-child { border-bottom: 1px solid var(--border); }
+body[data-visual-style=editorial] .option:has(input:checked) { background: color-mix(in srgb, var(--primary) 7%, transparent); }
+body[data-visual-style=editorial] .option[data-index]::after {
+  border-radius: 0;
+  background: transparent;
+  color: var(--primary);
+}
+body[data-visual-style=editorial] .cover-frame,
+body[data-visual-style=editorial] .cover {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+body[data-visual-style=editorial] progress { block-size: 3px; }
+body[data-visual-style=editorial] .question-progress {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+body[data-visual-style=editorial] .dimension-spectrum {
+  border: 0;
+  border-block: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+}
+body[data-visual-style=editorial] .report-narrative section { padding-block: 24px; }
+body[data-visual-style=editorial] .report-narrative section h2 { font-size: 1.4em; }
+body[data-visual-style=editorial] .story-hud { border-top: 3px solid var(--primary); }
+body[data-visual-style=editorial] .story-stat,
+body[data-visual-style=editorial] .story-ending-tag {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 0;
+}
+body[data-visual-style=editorial] .story-choices button {
+  border: 0;
+  border-top: 1px solid var(--border);
+  background: transparent;
+}
+body[data-visual-style=editorial] .utility-form { border-top: 3px solid var(--primary); padding-top: 20px; }
+body[data-visual-style=editorial] .utility-field input,
+body[data-visual-style=editorial] .utility-stat {
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  background: transparent;
+}
+@keyframes editorial-curtain {
+  0% { clip-path: inset(0 0 100% 0); transform: scale(1.06); }
+  100% { clip-path: inset(0 0 0 0); transform: scale(1); }
+}
+@keyframes editorial-type-reveal {
+  0% { opacity: 0; transform: translateY(14px); letter-spacing: 0em; }
+  100% { opacity: 1; transform: translateY(0); letter-spacing: -.035em; }
+}
+@keyframes editorial-rule-in {
+  0% { opacity: 0; transform: translateX(-14px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body[data-visual-style=editorial]:is([data-motion=gentle], [data-motion=immersive]) .cover-frame .cover {
+    animation: editorial-curtain 640ms cubic-bezier(.16, 1, .3, 1) backwards;
+  }
+  body[data-visual-style=editorial]:is([data-motion=gentle], [data-motion=immersive]) h1 {
+    animation: editorial-type-reveal 420ms cubic-bezier(.16, 1, .3, 1) backwards;
+  }
+  body[data-visual-style=editorial]:is([data-motion=gentle], [data-motion=immersive]) :is(.report-match, .story-ending-tag, .utility-grade) {
+    animation: editorial-rule-in 380ms cubic-bezier(.16, 1, .3, 1) 110ms backwards;
+  }
+  body[data-visual-style=editorial]:is([data-motion=gentle], [data-motion=immersive]) .save-cta::after {
+    content: none;
+  }
+}
+@container (max-width: 520px) {
+  body[data-visual-style=editorial] .screen-intro .quiz-front { grid-template-columns: minmax(0, 1fr); }
+}
