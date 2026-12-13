@@ -1,16 +1,15 @@
-import { useEffect, useRef, useState } from 'react'
-import { ExternalLink, RefreshCw, Store, Upload } from 'lucide-react'
+import { useEffect, useState } from 'react'
+import { ExternalLink, RefreshCw, Store } from 'lucide-react'
 import { Field, NumberField, Panel, SelectField } from '../components/fields'
 import {
   defaultGlobalLiveSettings, defaultProductLiveConfig,
   type GlobalLiveSettings, type LiveAnnouncement, type ProductLiveConfig,
 } from '../core/live'
 import {
-  loadLiveSummary, quickListProducts, saveLiveSettings, saveProductLiveConfig, uploadProductBuyerHtml,
+  loadLiveSummary, quickListProducts, saveLiveSettings, saveProductLiveConfig,
   type LiveSummaryResponse, type ProductLiveStats, type StatBucket,
 } from '../services/live-ops'
 import { hostedStorage } from '../services/server-workspace'
-import { formatFileSize } from './graphics'
 import { Alert, OpsMain, ProductSelect, Toggle, useAction } from './ui'
 import type { OpsPage } from './workspace'
 
@@ -56,7 +55,6 @@ export function MetricsPage({ ops, products, remove }: Omit<OpsPage, 'products'>
   const [productId, setProductId] = useState(products[0]?.id ?? '')
   const [globalDraft, setGlobalDraft] = useState<GlobalLiveSettings>(defaultGlobalLiveSettings)
   const [productDraft, setProductDraft] = useState<ProductLiveConfig>(defaultProductLiveConfig)
-  const htmlUploadRef = useRef<HTMLInputElement>(null)
 
   const selectedId = products.some(item => item.id === productId) ? productId : (products[0]?.id ?? '')
   const marketing = selectedId ? ops.value.marketing[selectedId] : undefined
@@ -300,30 +298,6 @@ export function MetricsPage({ ops, products, remove }: Omit<OpsPage, 'products'>
           setSummary(prev => prev ? { ...prev, configs: { ...prev.configs, [selectedId]: saved } } : prev)
           action.setMessage('已保存该产品的展示馆上架状态与公告配置。')
         })}>保存上架与公告配置</button>
-        <input
-          ref={htmlUploadRef}
-          type="file"
-          accept=".html,.htm,text/html"
-          style={{ display: 'none' }}
-          onChange={event => {
-            const file = event.target.files?.[0]
-            event.target.value = ''
-            if (!file || !selectedId) return
-            void action.run(async () => {
-              const html = await file.text()
-              const res = await uploadProductBuyerHtml(selectedId, file.name, html)
-              setSummary(prev => prev ? {
-                ...prev,
-                deliverableIds: [...new Set([...(prev.deliverableIds ?? []), selectedId])],
-                uploadedHtmlMeta: { ...(prev.uploadedHtmlMeta ?? {}), [selectedId]: { filename: res.filename, bytes: res.bytes, updatedAt: res.updatedAt } },
-              } : prev)
-              action.setMessage(`已上传最新买家 HTML「${res.filename}」（${formatFileSize(res.bytes)}），线上用户与分享链接已同步更新。`)
-            })
-          }}
-        />
-        <button type="button" className="btn" disabled={!selectedId || action.busy} onClick={() => htmlUploadRef.current?.click()}>
-          <Upload size={14} />上传最新买家 HTML
-        </button>
         {selectedId && summary?.deliverableIds?.includes(selectedId) && (
           <a className="btn" href={`/play/${encodeURIComponent(selectedId)}`} target="_blank" rel="noopener noreferrer">
             <ExternalLink size={14} />在线预览
@@ -332,11 +306,9 @@ export function MetricsPage({ ops, products, remove }: Omit<OpsPage, 'products'>
       </div>
       {selectedId && (
         <p className="ops-muted">
-          {summary?.uploadedHtmlMeta?.[selectedId]
-            ? `已手动上传最新买家 HTML：${summary.uploadedHtmlMeta[selectedId].filename}（${formatFileSize(summary.uploadedHtmlMeta[selectedId].bytes)} · ${new Date(summary.uploadedHtmlMeta[selectedId].updatedAt).toLocaleString()}）`
-            : summary?.deliverableIds?.includes(selectedId)
-              ? '当前线上播放使用最近一次导出的买家 HTML，也可点击上方「上传最新买家 HTML」直接覆盖更新。'
-              : '该产品暂未生成可在线播放的买家 HTML，请先导出或点击上方「上传最新买家 HTML」。'}
+          {summary?.deliverableIds?.includes(selectedId)
+            ? '线上播放已自动同步最近一次导出的买家 HTML。'
+            : '该产品暂未生成可在线播放的买家 HTML，请在交付页点击「导出买家 HTML」自动同步。'}
         </p>
       )}
     </Panel>}

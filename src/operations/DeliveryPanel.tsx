@@ -1,11 +1,10 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { Download, ExternalLink, Upload } from 'lucide-react'
+import { useEffect, useMemo, useState } from 'react'
+import { Download, ExternalLink } from 'lucide-react'
 import { Field, Panel, SelectField } from '../components/fields'
 import { GenerationProgress } from '../components/generation-progress'
 import { downloadBlob } from '../core/export'
 import type { Project } from '../core/project'
 import { runtimeProduct } from '../core/project'
-import { uploadProductBuyerHtml } from '../services/live-ops'
 import { hostedStorage } from '../services/server-workspace'
 import { packagePreview, recoverRelease, snapshot } from './delivery'
 import { differences } from './diff'
@@ -33,7 +32,6 @@ export function DeliveryPanel({ product,ops,publish,restore,marketing,qa }: {
   const [compare,setCompare] = useState(false)
   const [exportStage, setExportStage] = useState('')
   const [exported, setExported] = useState<DeliveryExport | null>(null)
-  const uploadInputRef = useRef<HTMLInputElement>(null)
   const action = useAction()
   useEffect(() => {
     setExported(null)
@@ -94,31 +92,12 @@ export function DeliveryPanel({ product,ops,publish,restore,marketing,qa }: {
         <button className="btn" onClick={qa}>打开 QA 实验室</button>
         <button className="btn" onClick={marketing}>编辑营销素材</button>
         <button className="btn solid" disabled={action.busy} onClick={() => void action.run(() =>
-          runExport('html', base, version, '买家 HTML 已导出，发布记录已保存。'))}>导出买家 HTML</button>
-        {hostedStorage && <>
-          <input
-            ref={uploadInputRef}
-            type="file"
-            accept=".html,.htm,text/html"
-            style={{ display: 'none' }}
-            onChange={event => {
-              const file = event.target.files?.[0]
-              event.target.value = ''
-              if (!file) return
-              void action.run(async () => {
-                const html = await file.text()
-                const res = await uploadProductBuyerHtml(product.id, file.name, html)
-                action.setMessage(`已上传最新买家 HTML「${res.filename}」（${formatFileSize(res.bytes)}），线上用户与分享链接已同步生效。`)
-              })
-            }}
-          />
-          <button type="button" className="btn" disabled={action.busy} onClick={() => uploadInputRef.current?.click()}>
-            <Upload size={14} />上传最新买家 HTML
-          </button>
+          runExport('html', base, version, '买家 HTML 已导出，展示馆与在线玩页面已自动同步。'))}>导出买家 HTML</button>
+        {hostedStorage && (
           <a className="btn" href={`/play/${encodeURIComponent(product.id)}`} target="_blank" rel="noopener noreferrer">
             <ExternalLink size={14} />在线预览
           </a>
-        </>}
+        )}
       </div>
       <details><summary>预览卖家 ZIP 内容</summary><div className="ops-stack">
         <p>共 {preview.entries.length} 个文件 · 预计总大小 {formatFileSize(preview.totalBytes)}（买家 HTML {new Intl.NumberFormat('zh').format(preview.htmlBytes)} 字节）</p>
